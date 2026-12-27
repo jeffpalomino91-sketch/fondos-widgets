@@ -1,0 +1,8 @@
+# Fondos para widgets
+
+Imágenes de fondo para widgets personales de iPhone.
+
+**No son de dominio público y no se ofrecen para reutilizar.**
+
+- `lobo.jpg`, `oso.jpg`, `aguila.jpg`, `aurora.jpg`: adaptadas de imágenes encontradas en Pinterest. Los derechos son de sus autores. Si una es tuya y quieres que se retire, abre un "issue" y se quitará.
+- `luna-00.jpg` a `luna-29.jpg`: adaptadas (color, sombra de cada fase y fondo) de [FullMoon2010.jpg](https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg), de Gregory H. Revera, con licencia [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Estas versiones se comparten con la misma licencia.
