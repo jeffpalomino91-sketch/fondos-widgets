@@ -13,4 +13,4 @@ Créditos: luna-foto-* y luna-cuadro-* se basan en "FullMoon2010" de Gregory H. 
 
 `viaje-foto.jpg` y `viaje-cuadro.jpg`: adaptadas de una imagen encontrada en Pinterest. Los derechos son de su autor.
 
-`clima-*.jpg`, `versiculo-*.jpg` y `fecha-*.jpg`: adaptadas de imágenes encontradas en Pinterest. Los derechos son de sus autores.
+`clima-*.jpg`, `versiculo-*.jpg`, `fecha-*.jpg` y `agenda-*.jpg`: adaptadas de imágenes encontradas en Pinterest. Los derechos son de sus autores.
