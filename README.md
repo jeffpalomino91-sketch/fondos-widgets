@@ -14,3 +14,5 @@ Créditos: luna-foto-* y luna-cuadro-* se basan en "FullMoon2010" de Gregory H. 
 `viaje-foto.jpg` y `viaje-cuadro.jpg`: adaptadas de una imagen encontrada en Pinterest. Los derechos son de su autor.
 
 `clima-*.jpg`, `versiculo-*.jpg`, `fecha-*.jpg` y `agenda-*.jpg`: adaptadas de imágenes encontradas en Pinterest. Los derechos son de sus autores.
+
+`aurora-denali-foto.jpg` y `aurora-denali-cuadro.jpg`: adaptadas (encuadre y tonos dorados) de [North to Alaska: Aurora in Denali](https://www.nps.gov/npgallery/AssetDetail/25bd4abb-1dd8-b71c-0725-947a3f439a20), NPS / Jacob W. Frank, dominio público.
