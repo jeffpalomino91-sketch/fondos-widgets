@@ -10,3 +10,5 @@ Imágenes de fondo para widgets personales de iPhone.
 Las imágenes `bosque-luna-*.jpg` son una adaptación en verde de las mismas fotos de la luna (Gregory H. Revera, CC BY-SA 3.0).
 
 Créditos: luna-foto-* y luna-cuadro-* se basan en "FullMoon2010" de Gregory H. Revera (Wikimedia Commons, CC BY-SA 3.0), con la fase y el tono modificados; se comparten con la misma licencia. aurora-foto y aurora-cuadro: U.S. Air Force, dominio público.
+
+`viaje-foto.jpg` y `viaje-cuadro.jpg`: adaptadas de una imagen encontrada en Pinterest. Los derechos son de su autor.
